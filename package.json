@@ -1,0 +1,30 @@
+{
+  "name": "base-engineering-platform",
+  "description": "The SPLectrum engineering platform as data, run with Bare: every organisation, package and module and its state, the Platform State Report.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "modules": [
+    "pear-full-square/base-engineering-platform",
+    "pear-full-square/mrepo-base-info",
+    "pear-full-square/pkgm-base-check"
+  ],
+  "principal": [
+    "pear-full-square/base-engineering-platform"
+  ],
+  "template": {
+    "repository": "haiccing/base-docs-package",
+    "commit": "430f43b5d535e0649fe693aef504b4b97a14a283"
+  },
+  "scripts": {
+    "test": "bare test/run.js"
+  },
+  "status": "active",
+  "pending": [],
+  "signoff": {
+    "package": { "date": "2026-12-07", "commit": "111ac4a6ad50bb7d8d4d69e7b06acf9b9b7c290c" },
+    "integration": null,
+    "regression": null
+  }
+}
